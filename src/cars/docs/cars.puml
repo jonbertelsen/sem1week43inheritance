@@ -1,0 +1,30 @@
+@startuml
+title Garage
+
+class PetrolCar {
+  fuelEfficiency: double
+  fuelCapacity: int
+  --
+  String getInfo()
+}
+
+class EV {
+  batteryCapacity: int
+  lastCharged: LocalTime
+  --
+  String getInfo()
+}
+
+ class Car {
+   brand: String
+   model: String
+   fuelsource: enum
+   milage: int
+   --
+   void saveToFile()
+   void readFromFile()
+ }
+
+ Car <|-- PetrolCar
+Car <|-- EV
+@enduml
