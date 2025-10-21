@@ -1,5 +1,5 @@
 package cars;
 
 public enum FuelSource {
-    PETROL, ELECTRICITY;
+    PETROL, ELECTRICITY, HYBRID;
 }
